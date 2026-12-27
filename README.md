@@ -39,7 +39,7 @@
 
 > <img src="./images/Infov2.png" width="20" align="center" /> **Хотите сделать своё приложение?** Вы можете опубликовать свою работу!
 > 
-> <img src="./images/Warningv2.png" width="20" align="center" /> **Важное условие:** размер файла не должен превышать **2.5 GB** (иначе система выдаст ошибку <img src="./images/errorv2.png" width="18" align="center" />).
+> <img src="./images/Warningv2.png" width="20" align="center" /> **Важное условие:** размер файла не должен превышать **2.5 GB** (иначе мы в праве не принять Ваше приложение <img src="./images/errorv2.png" width="18" align="center" />).
 
 <a href="https://tilda.ws" target="_blank">
   <img src="./images/appstore.png" width="100%" alt="Магазин приложений — Нажмите, чтобы войти" />
@@ -48,22 +48,6 @@
 ### <img src="./images/Infov2var2.png" width="22" align="center" /> Быстрые переходы:
 * <img src="./images/successv2.png" width="20" align="center" /> **[Перейти в Магазин Приложений](https://tilda.ws)**
 * <img src="./images/ConfigEditor.png" width="20" align="center" /> **[Портал для разработчиков (Devs)](https://tilda.ws)**
-
----
-
-## <img src="./images/Celebration.png" width="28" align="center" /> Новый дизайн системных уведомлений (v2)
-
-В проекте полностью обновились стандартные системные иконки интерфейса:
-
-<p align="center">
-  <img src="./images/Infov2.png" width="38" title="Информация" /> &nbsp;&nbsp;
-  <img src="./images/Infov2var2.png" width="38" title="Информация (вариант 2)" /> &nbsp;&nbsp;
-  <img src="./images/successv2.png" width="38" title="Успешно" /> &nbsp;&nbsp;
-  <img src="./images/Warningv2.png" width="38" title="Предупреждение" /> &nbsp;&nbsp;
-  <img src="./images/errorv2.png" width="38" title="Ошибка" /> &nbsp;&nbsp;
-  <img src="./images/questionv2.png" width="38" title="Вопрос" /> &nbsp;&nbsp;
-  <img src="./images/Oof.png" width="38" title="Oof" />
-</p>
 
 ---
 
