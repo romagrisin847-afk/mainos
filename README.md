@@ -39,7 +39,7 @@
 
 > <img src="./images/Infov2.png" width="20" align="center" /> **Хотите сделать своё приложение?** Вы можете опубликовать свою работу!
 > 
-> <img src="./images/Warningv2.png" width="20" align="center" /> **Важное условие:** размер файла не должен превышать **2.5 GB** (иначе мы в праве не принять Ваше приложение <img src="./images/errorv2.png" width="18" align="center" />).
+> <img src="./images/Warningv2.png" width="20" align="center" /> **Важное условие:** размер файла не должен превышать **2.5 GB** (иначе мы вправе не принять Ваше приложение <img src="./images/errorv2.png" width="18" align="center" />).
 
 <a href="https://tilda.ws" target="_blank">
   <img src="./images/appstore.png" width="100%" alt="Магазин приложений — Нажмите, чтобы войти" />
