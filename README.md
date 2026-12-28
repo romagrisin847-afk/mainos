@@ -1,69 +1,51 @@
-<div align="center">
-  <img src="./images/Systemico17.png" width="64" alt="Логотип ГлавнаяОС" />
-  <h1>ГлавнаяОС</h1>
-  <p><b>Операционная система на базе PowerPoint (2024)</b></p>
-  <p>
-    <a href="#скачать-и-установить">Скачать</a> •
-    <a href="#кастомизация-и-моды">Моды</a> •
-    <a href="#магазин-приложений-app-store">App Store</a> •
-    <a href="#обратная-связь">Поддержка</a>
-  </p>
-</div>
+<img src="./images/Systemico17.png" width="56" alt="Systemico17" />
 
-> <img src="./images/Infov2var2.png" width="20" align="center" /> Сейчас это концепт-система внутри презентации, но в планах — перенос проекта в полноценную графическую оболочку в формате `.exe`.
+# ГлавнаяОС
+### Операционная система на базе PowerPoint (2024)
 
-<a href="https://google.com" target="_blank">
-  <img src="./images/main.png" width="100%" alt="Главный экран ГлавнаяОС — Нажмите, чтобы перейти к скачиванию" />
+Сейчас это концепт-система внутри презентации, но совсем скоро проект станет полноценной графической оболочкой в формате `.exe`.
+
+[Скачать RU-версию](ССЫЛКА_НА_СКАЧИВАНИЕ_РУССКОЙ_ВЕРСИИ) • [MainOS (Global)](ССЫЛКА_НА_ГЛОБАЛЬНУЮ_ВЕРСИЮ_MAINOS) • [PowerPoint 2024](ССЫЛКА_НА_POWERPOINT_2024)
+
+<br />
+
+<a href="ССЫЛКА_НА_СКАЧИВАНИЕ_РУССКОЙ_ВЕРСИИ" target="_blank">
+  <img src="./images/main.png" width="100%" alt="Главный экран ГлавнаяОС" />
 </a>
 
----
+<br />
 
-## <img src="./images/AboutSystem.png" width="28" align="center" /> Скачать и установить
+## Кастомизация и моды
+### Меняй систему под себя
 
-Выберите подходящую версию системы и убедитесь, что у вас установлен нужный софт для запуска макросов и анимаций:
+Создавай уникальные темы оформления, добавляй свои фишки и делись сборками с остальными.
 
-| Компонент | Описание | Ссылка |
-| :--- | :--- | :--- |
-| <img src="./images/Celebration.png" width="20" align="center" /> **ГлавнаяОС (RU)** | Русская версия с визуализацией установки | [Скачать RU-версию](https://google.com) |
-| <img src="./images/Systemico17.png" width="20" align="center" /> **MainOS (Global)** | Международная версия на английском языке | [Скачать Global-версию](https://tilda.ws) |
-| <img src="./images/ConfigEditor.png" width="20" align="center" /> **PowerPoint 2024** | Рекомендуемая версия ПО для корректной работы | [Перейти к софту](https://google.com) |
-
----
-
-## <img src="./images/ConfigEditor.png" width="28" align="center" /> Кастомизация и моды
-
-Вы можете менять систему под себя: создавать собственные темы оформления, добавлять новые функции и делиться сборками с сообществом.
-
-<a href="https://google.com" target="_blank">
-  <img src="./images/dev.png" width="100%" alt="Разработка и моды ГлавнаяОС" />
+<a href="ССЫЛКА_НА_СТРАНИЦУ_ИЛИ_КАТАЛОГ_МОДОВ" target="_blank">
+  <img src="./images/dev.png" width="100%" alt="Разработка и моды" />
 </a>
 
-<p align="center">
-  <img src="./images/Celebration.png" width="20" align="center" /> <a href="https://google.com"><b>Смотреть каталог доступных модификаций →</b></a>
-</p>
+<img src="./images/Celebration.png" width="18" align="center" /> **[Смотреть доступные модификации →](ССЫЛКА_НА_СТРАНИЦУ_ИЛИ_КАТАЛОГ_МОДОВ)**
 
----
+<br />
 
-## <img src="./images/successv2.png" width="28" align="center" /> Магазин приложений (App Store)
+## App Store
+### Проверенные приложения и мини-игры
 
-Каталог проверенных программ и мини-игр для **ГлавнаяОС**. Все файлы проходят ручную модерацию на отсутствие вирусов и безопасность встроенных макросов.
+Все программы в каталоге проходят строгую проверку на отсутствие вирусов и безопасность макросов.
 
-<a href="https://tilda.ws" target="_blank">
-  <img src="./images/appstore.png" width="100%" alt="Магазин приложений ГлавнаяОС" />
+<a href="ССЫЛКА_НА_МАГАЗИН_ПРИЛОЖЕНИЙ" target="_blank">
+  <img src="./images/appstore.png" width="100%" alt="Магазин приложений" />
 </a>
 
-### <img src="./images/Infov2.png" width="22" align="center" /> Разработчикам приложений
-Вы можете создать и опубликовать собственную программу в нашем магазине:
-* <img src="./images/Warningv2.png" width="18" align="center" /> **Лимит размера:** вес файла не должен превышать **2.5 GB** (иначе заявка будет отклонена <img src="./images/errorv2.png" width="16" align="center" />).
-* <img src="./images/successv2.png" width="18" align="center" /> **[Открыть Магазин Приложений](https://tilda.ws)**
-* <img src="./images/ConfigEditor.png" width="18" align="center" /> **[Перейти на портал для разработчиков (Devs)](https://tilda.ws)**
+> <img src="./images/Infov2.png" width="18" align="center" /> **Хочешь опубликовать своё приложение?**  
+> Загружай работу через портал разработчиков. Главное условие: файл не должен превышать **2.5 GB**, иначе мы не сможем его принять <img src="./images/errorv2.png" width="16" align="center" />
+
+<img src="./images/successv2.png" width="18" align="center" /> **[Перейти в App Store](ССЫЛКА_НА_МАГАЗИН_ПРИЛОЖЕНИЙ)**  
+<img src="./images/ConfigEditor.png" width="18" align="center" /> **[Портал для разработчиков (Devs)](ССЫЛКА_НА_ПОРТАЛ_ДЛЯ_РАЗРАБОТЧИКОВ)**
+
+<br />
 
 ---
 
-<div align="center" id="обратная-связь">
-  <p>
-    <img src="./images/questionv2.png" alt="Вопрос" width="24" align="center" /> 
-    <b>Нашли баг или хотите предложить идею?</b><br />
-    Создайте <i>Issue</i> в этом репозитории, и мы обязательно ответим! <img src="./images/Oof.png" alt="Oof" width="24" align="center" />
-  </p>
-</div>
+<img src="./images/questionv2.png" width="20" align="center" /> **Что-то пошло не так или есть идея?**  
+Создай *Issue* в этом репозитории — разберёмся и ответим <img src="./images/Oof.png" width="20" align="center" />
