@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./images/Systemico17.1.png" width="64" alt="Логотип ГлавнаяОС" />
+  <img src="./images/Systemico17.png" width="64" alt="Логотип ГлавнаяОС" />
   <h1>ГлавнаяОС</h1>
   <p><b>Операционная система на базе PowerPoint (2024)</b></p>
   <p>
@@ -25,7 +25,7 @@
 | Компонент | Описание | Ссылка |
 | :--- | :--- | :--- |
 | <img src="./images/Celebration.png" width="20" align="center" /> **ГлавнаяОС (RU)** | Русская версия с визуализацией установки | [Скачать RU-версию](https://google.com) |
-| <img src="./images/Systemico17.1.png" width="20" align="center" /> **MainOS (Global)** | Международная версия на английском языке | [Скачать Global-версию](https://tilda.ws) |
+| <img src="./images/Systemico17.png" width="20" align="center" /> **MainOS (Global)** | Международная версия на английском языке | [Скачать Global-версию](https://tilda.ws) |
 | <img src="./images/ConfigEditor.png" width="20" align="center" /> **PowerPoint 2024** | Рекомендуемая версия ПО для корректной работы | [Перейти к софту](https://google.com) |
 
 ---
