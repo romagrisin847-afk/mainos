@@ -1,56 +1,69 @@
-# <img src="./images/Systemico17.1.png" width="38" align="center" /> ГлавнаяОС
+<div align="center">
+  <img src="./images/Systemico17.1.png" width="64" alt="Логотип ГлавнаяОС" />
+  <h1>ГлавнаяОС</h1>
+  <p><b>Операционная система на базе PowerPoint (2024)</b></p>
+  <p>
+    <a href="#скачать-и-установить">Скачать</a> •
+    <a href="#кастомизация-и-моды">Моды</a> •
+    <a href="#магазин-приложений-app-store">App Store</a> •
+    <a href="#обратная-связь">Поддержка</a>
+  </p>
+</div>
 
-> <img src="./images/Infov2var2.png" width="20" align="center" /> Операционная Система на основе PowerPoint (2024). Это трудно назвать полноценной системой, но возможно скоро проект станет полноценной графической оболочкой в виде `.exe` файла!
+> <img src="./images/Infov2var2.png" width="20" align="center" /> Сейчас это концепт-система внутри презентации, но в планах — перенос проекта в полноценную графическую оболочку в формате `.exe`.
 
 <a href="https://google.com" target="_blank">
-  <img src="./images/main.png" width="100%" alt="Главный экран ГлавнаяОС — Нажмите, чтобы перейти сразу к скачиванию" />
+  <img src="./images/main.png" width="100%" alt="Главный экран ГлавнаяОС — Нажмите, чтобы перейти к скачиванию" />
 </a>
 
 ---
 
-## <img src="./images/AboutSystem.png" width="28" align="center" /> Основные ссылки проекта
+## <img src="./images/AboutSystem.png" width="28" align="center" /> Скачать и установить
 
-### <img src="./images/Celebration.png" width="24" align="center" /> [ГлавнаяОС — Русская версия (Визуализация установки)](https://google.com)
-* Нажмите на главное изображение выше или на эту ссылку, чтобы скачать русскую версию.
+Выберите подходящую версию системы и убедитесь, что у вас установлен нужный софт для запуска макросов и анимаций:
 
-### <img src="./images/Systemico17.1.png" width="24" align="center" /> [MainOS — Global Version](https://tilda.ws)
-* Глобальная версия операционной системы для международных пользователей.
-
-### <img src="./images/ConfigEditor.png" width="24" align="center" /> [Необходимый софт: PowerPoint 2024](https://google.com)
-* Версия PowerPoint, оптимизированная для корректной работы всех функций системы.
+| Компонент | Описание | Ссылка |
+| :--- | :--- | :--- |
+| <img src="./images/Celebration.png" width="20" align="center" /> **ГлавнаяОС (RU)** | Русская версия с визуализацией установки | [Скачать RU-версию](https://google.com) |
+| <img src="./images/Systemico17.1.png" width="20" align="center" /> **MainOS (Global)** | Международная версия на английском языке | [Скачать Global-версию](https://tilda.ws) |
+| <img src="./images/ConfigEditor.png" width="20" align="center" /> **PowerPoint 2024** | Рекомендуемая версия ПО для корректной работы | [Перейти к софту](https://google.com) |
 
 ---
 
-## <img src="./images/ConfigEditor.png" width="28" align="center" /> Модифицируйте и кастомизируйте!
+## <img src="./images/ConfigEditor.png" width="28" align="center" /> Кастомизация и моды
 
-Модифицируйте систему под себя: создавайте уникальные моды, визуальные стили и свои собственные фишки!
+Вы можете менять систему под себя: создавать собственные темы оформления, добавлять новые функции и делиться сборками с сообществом.
 
 <a href="https://google.com" target="_blank">
-  <img src="./images/dev.png" width="100%" alt="Разработка" />
+  <img src="./images/dev.png" width="100%" alt="Разработка и моды ГлавнаяОС" />
 </a>
 
-<img src="./images/Celebration.png" width="22" align="center" /> **[Смотреть доступные модификации](https://google.com)**
+<p align="center">
+  <img src="./images/Celebration.png" width="20" align="center" /> <a href="https://google.com"><b>Смотреть каталог доступных модификаций →</b></a>
+</p>
 
 ---
 
 ## <img src="./images/successv2.png" width="28" align="center" /> Магазин приложений (App Store)
 
-В нашем Магазине содержатся приложения, которые прошли строгую верификацию на отсутствие вирусов и безопасность макросов.
-
-> <img src="./images/Infov2.png" width="20" align="center" /> **Хотите сделать своё приложение?** Вы можете опубликовать свою работу!
-> 
-> <img src="./images/Warningv2.png" width="20" align="center" /> **Важное условие:** размер файла не должен превышать **2.5 GB** (иначе мы вправе не принять Ваше приложение <img src="./images/errorv2.png" width="18" align="center" />).
+Каталог проверенных программ и мини-игр для **ГлавнаяОС**. Все файлы проходят ручную модерацию на отсутствие вирусов и безопасность встроенных макросов.
 
 <a href="https://tilda.ws" target="_blank">
-  <img src="./images/appstore.png" width="100%" alt="Магазин приложений — Нажмите, чтобы войти" />
+  <img src="./images/appstore.png" width="100%" alt="Магазин приложений ГлавнаяОС" />
 </a>
 
-### <img src="./images/Infov2var2.png" width="22" align="center" /> Быстрые переходы:
-* <img src="./images/successv2.png" width="20" align="center" /> **[Перейти в Магазин Приложений](https://tilda.ws)**
-* <img src="./images/ConfigEditor.png" width="20" align="center" /> **[Портал для разработчиков (Devs)](https://tilda.ws)**
+### <img src="./images/Infov2.png" width="22" align="center" /> Разработчикам приложений
+Вы можете создать и опубликовать собственную программу в нашем магазине:
+* <img src="./images/Warningv2.png" width="18" align="center" /> **Лимит размера:** вес файла не должен превышать **2.5 GB** (иначе заявка будет отклонена <img src="./images/errorv2.png" width="16" align="center" />).
+* <img src="./images/successv2.png" width="18" align="center" /> **[Открыть Магазин Приложений](https://tilda.ws)**
+* <img src="./images/ConfigEditor.png" width="18" align="center" /> **[Перейти на портал для разработчиков (Devs)](https://tilda.ws)**
 
 ---
 
-<p align="center">
-  <img src="./images/questionv2.png" alt="Вопрос" width="26" align="center" /> <i>Возникли вопросы или идеи? Создайте Issue в этом репозитории!</i> <img src="./images/Oof.png" alt="Oof" width="26" align="center" />
-</p>
+<div align="center" id="обратная-связь">
+  <p>
+    <img src="./images/questionv2.png" alt="Вопрос" width="24" align="center" /> 
+    <b>Нашли баг или хотите предложить идею?</b><br />
+    Создайте <i>Issue</i> в этом репозитории, и мы обязательно ответим! <img src="./images/Oof.png" alt="Oof" width="24" align="center" />
+  </p>
+</div>
