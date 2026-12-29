@@ -2,7 +2,7 @@
 
 <img src="./images/Systemico17.png" width="52" alt="Systemico17" />
 
-# ГлавнаяОС
+# mainOS
 ### Операционная система на базе PowerPoint (2024)
 
 <p><a href="ССЫЛКА_НА_СКАЧИВАНИЕ_РУССКОЙ_ВЕРСИИ"><img src="./buttons/ButtonDownloadRu.png" height="42" alt="Загрузить ГлавнаяОС" /></a>&nbsp;&nbsp;<a href="ССЫЛКА_НА_POWERPOINT_2024"><img src="./buttons/PowerPointDownloadRU.png" height="42" alt="Загрузить PowerPoint 2024" /></a></p>
