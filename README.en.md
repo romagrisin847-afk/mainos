@@ -2,7 +2,7 @@
 
 <img src="./images/Systemico17.png" width="52" alt="Systemico17" />
 
-# MainOS
+# mainOS
 ### Operating System based on PowerPoint (2024)
 
 <p><a href="ССЫЛКА_НА_ГЛОБАЛЬНУЮ_ВЕРСИЮ_MAINOS"><img src="./buttons/ButtonDownloadEn.png" height="42" alt="Download MainOS" /></a>&nbsp;&nbsp;<a href="ССЫЛКА_НА_POWERPOINT_2024"><img src="./buttons/PowerPointDownloadEn.png" height="42" alt="Download PowerPoint 2024" /></a></p>
